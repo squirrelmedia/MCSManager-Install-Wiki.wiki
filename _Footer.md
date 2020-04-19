@@ -1,0 +1,1 @@
+感谢您阅读此Wiki，如教程中有明显逻辑错误请提交[Issues](https://github.com/squirrelmedia/MCSManager-Install-Wiki/issues)，感谢您的指正
