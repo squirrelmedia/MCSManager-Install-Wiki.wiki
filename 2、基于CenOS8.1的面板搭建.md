@@ -33,8 +33,12 @@
     v12.16.2
     #即为安装成功`
 	
-#### 3.安装 Git
-    yum install git
+#### 3.安装 Git及Java
+    #安装Git 2.18.2
+	yum install git
+	
+	#安装Java 1.8.0
+	yum install java
 
 #### 4.同步MCSManager项目并运行测试
     #同步 MCSManager 项目(为保证国内下载速度，本链接为码云Gitee托管，源代码未经任何改动并同步更新)
