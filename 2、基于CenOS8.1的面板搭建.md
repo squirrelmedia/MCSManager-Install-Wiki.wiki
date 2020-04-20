@@ -84,7 +84,31 @@
     [ 2020-4-20 2:14:57 ] [ INFO ] 文档参阅: https://github.com/suwings/mcsmanager
     [ 2020-4-20 2:14:57 ] [ INFO ] 控制面板已经启动
 	
-#### 5.访问 服务器IP:23333 即可访问管理面板
+#### # 测试成功即可按Ctrl+C 结束控制面板进程
+
+#### 5.安装Screen让进程在后台运行
+
+
+- 输入代码安装Screen
+
+	
+        yum install -y screen
+
+- 创建一个window让面板进程在后台运行，不受ssh连接影响
+
+		#进入MSCManager目录
+    	cd /MSCManager
+    	
+    	#创建一个名为mscm的window
+    	screen -s mscm
+    	
+    	#运行MSCManager管理面板
+    	npm start
+
+#### # 运行成功后，依次按键盘 `Ctrl+A` `D` 将窗口丢到后台执行，并会回到还没进 screen 时的状态，此时在 screen session 里，每个 window 内运行的 process (无论是前台/后台)都在继续执行，即使断开SSH连接也不影响。
+
+
+#### 6.访问 服务器IP:23333 即可访问管理面板
 `默认用户名为：#master`
 
 `默认密码为：123456`
