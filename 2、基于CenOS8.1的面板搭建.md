@@ -1,6 +1,6 @@
 ### 本章教程所使用的临时演示服务器规格为
 - 阿里云 4 vCPU 8 GiB ecs.sn1ne.xlarge   100Mbps (峰值)
-- 系统 CentOS 8.1（Python3.6）
+- 系统 CentOS 8.1（Python3.6.8）
 - 可承接理论至多900位用户(未经过压力测试)
 
 ### 本章教程操作最简单，同样也是MCSManager项目的Wiki中默认的安装方案，但文件管理较为困难
